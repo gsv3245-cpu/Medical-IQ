@@ -44,7 +44,7 @@ def BL(title="",h=340):
 
 @st.cache_data(show_spinner="Loading data...")
 def load():
-    df=pd.read_csv("/content/processed_hospital_data.csv")
+    df=pd.read_csv("processed_hospital_data.csv")
     for c in ["treatment_cost","hospital_stay_days","age","satisfaction_score","risk_score","cost_per_day","year","month"]:
         if c in df.columns: df[c]=pd.to_numeric(df[c],errors="coerce")
     df.dropna(subset=["treatment_cost","age","hospital_stay_days"],inplace=True)
