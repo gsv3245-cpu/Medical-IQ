@@ -1,14 +1,23 @@
 # 🏥 Medical-IQ: Hospital Big Data Analytics Pipeline
 
+[![Live Dashboard](https://img.shields.io/badge/📊%20Live%20Dashboard-Streamlit-red?style=for-the-badge)](https://medical-iq-gytbvappw3ab7uukp24kuyw.streamlit.app/)
+
 [![GitHub Repository](https://img.shields.io/badge/GitHub-gsv3245--cpu%2FMedical--IQ-blue?logo=github)](https://github.com/gsv3245-cpu/Medical-IQ)
 [![Language](https://img.shields.io/badge/Language-Python-brightgreen)](https://www.python.org/)
 [![Framework](https://img.shields.io/badge/Framework-PySpark-orange)](#)
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 [![Status](https://img.shields.io/badge/Status-Active-success)](#)
+[![Dashboard](https://img.shields.io/badge/Dashboard-Live-brightgreen)](https://medical-iq-gytbvappw3ab7uukp24kuyw.streamlit.app/)
 
 ## 📌 Project Overview
 
 **Medical-IQ** is a comprehensive **Big Data analytics platform** designed to process and analyze healthcare data at scale. It leverages **Apache PySpark** to handle 110,000+ patient records and extract **10 actionable business insights** that drive healthcare decision-making.
+
+### 🚀 **Access Live Dashboard**
+
+🔗 **[View Live Dashboard](https://medical-iq-gytbvappw3ab7uukp24kuyw.streamlit.app/)** ← Click here to explore interactive healthcare analytics in real-time!
+
+The dashboard is hosted on Streamlit Cloud and is accessible 24/7 without any local installation required.
 
 ### 🎯 Problem Statement
 
@@ -481,6 +490,13 @@ For issues, feature requests, or feedback:
 ---
 
 ## 🎬 Quick Demo
+
+### 🌐 **Live Online** (Recommended - No Installation!)
+Simply click the button below to access the live dashboard:
+
+🔗 **[Open Live Dashboard](https://medical-iq-gytbvappw3ab7uukp24kuyw.streamlit.app/)** ✨
+
+### 💻 **Run Locally**
 
 1. **Start the app**:
    ```bash
